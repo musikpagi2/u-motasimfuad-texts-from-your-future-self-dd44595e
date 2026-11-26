@@ -1,0 +1,1 @@
+{"description":"One funny text message from your future self: the plant outlives you, and you're not five minutes away.","license":"MIT","main":"main.ts","name":"texts-from-your-future-self","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
